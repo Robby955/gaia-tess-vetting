@@ -1,0 +1,24 @@
+name: Candidate follow-up
+description: Claim a Gaia candidate or propose a sector to check.
+title: "Check Gaia-TROI-"
+labels: ["candidate"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Gaia candidate and sector
+      description: Give the Gaia-TROI identifier and the TESS sector you plan to check.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Signal to test
+      description: Give the period, its source, and what observation would distinguish the possible hosts.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Measurements
+      description: After running the check, attach the plot and fit JSON. Include the event count, source offset, and any ambiguity.

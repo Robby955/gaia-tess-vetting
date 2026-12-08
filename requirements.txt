@@ -1,0 +1,8 @@
+astropy==8.0.0
+astropy-healpix==2.0.1
+matplotlib==3.10.9
+numpy==2.4.4
+pandas==3.0.3
+requests==2.34.0
+scipy==1.17.1
+ipython==9.14.1
