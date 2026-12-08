@@ -33,7 +33,7 @@ Without `--binary`, the command searches the selected sector for a periodic dip,
 
 ## What the survey covers
 
-Binnenfeld et al. report 155 TESS aperture detections among 362 retained Gaia candidates. Their Figure 15 gives adopted TESS periods and epochs for six named examples. We checked [Gaia-TROI-01072](notebooks/gaia-troi-01072.ipynb) separately and recovered the named target in **all 28 sector fits** for the other five examples. [Original paper](https://arxiv.org/abs/2612.03385) · [Sector measurements](sweep/figure-screen.csv)
+Binnenfeld et al. report 155 TESS aperture detections among 362 retained Gaia candidates. They explicitly flag that an aperture dip alone cannot identify which star dimmed and encourage community follow-up. Their Figure 15 gives adopted TESS periods and epochs for six named examples. We checked [Gaia-TROI-01072](notebooks/gaia-troi-01072.ipynb) separately and recovered the named target in **all 28 sector fits** for the other five examples. [Original paper](https://arxiv.org/abs/2612.03385) · [Sector measurements](sweep/figure-screen.csv)
 
 An independent first pass covered **358 of the 361 remaining fields**. TESScut returned no sectors for three. Most fields have only a one-sector screen. Membership of 00948 in the authors’ group of 155 is undetermined. The survey records a blend at the binary period and does not establish a contamination rate for the published detections. [Survey table](sweep/gaia-tess-screen.csv) · [Methods and full sweep replay](docs/sweep.md)
 
