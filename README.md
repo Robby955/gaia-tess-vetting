@@ -1,12 +1,12 @@
 # Which star dimmed? Gaia candidates in TESS pixels
 
-TESS picks up a dip every **9.67 hours** in the aperture around Gaia-TROI-00948. A known eclipsing binary sits **28 arcseconds** from the candidate. Can we tell which star faded?
+Two TESS light curves show the same eclipses every **9.67 hours**. One is labeled **Gaia-TROI-00948 (TIC 41203815)**. The other belongs to a bright star eight arcseconds away, **TIC 41203817**. The light is missing from a third star: the known eclipsing binary **ZTF J193518.63+340641.6**.
 
-![TESS difference images from eight sectors place the eclipse on the neighboring binary. Gaia resolves the two light curves.](figures/gaia-troi-00948-neighbor.png)
+![Two archived TESS apertures show the same eclipses. Gaia measures each source separately and places the deep eclipse on the fainter binary.](figures/gaia-troi-00948-two-apertures.png)
 
-Across **444 primary eclipse windows in eight sectors**, the position of the missing light falls within **0.8–1.8 arcseconds of the binary** in every sector. Gaia provides a second check: it measured the stars separately. Near the predicted primary eclipse, the binary retained **53.6%** of its out-of-eclipse brightness. The candidate retained **99.97%**. Each median uses eight Gaia observations within ±0.05 orbital phase of primary minimum and is normalized to the same star’s median near quadrature.
+**What was known.** ATLAS recorded the period in 2018 with a dubious variability classification. ZTF classified the eclipsing binary in 2020. Published TESS tables later recorded the half-period under both bright target IDs and the full period under the second ID. Those TESS fits received selection scores of zero. We found no earlier public record explicitly assigning the short-period dip in the Gaia candidate’s aperture to the named ZTF binary. [Prior records and search scope](docs/gaia-troi-00948-prior-work.md)
 
-TESS alone has trouble distinguishing a faint star another 1.9 arcseconds from the binary. Gaia’s measurements of that third star also stay near baseline at primary minimum. Together, the position and the light curves identify the binary as the source of the 9.67-hour dip. The nature of the candidate’s separate **11.84-day** signal remains open. [Executed notebook](notebooks/gaia-troi-00948.ipynb) · [Full-size plot](figures/gaia-troi-00948-neighbor.png)
+**What the pixels show.** We used ZTF’s published eclipse time and period to predict the dips in TESS without adjusting the clock. Across **444 eclipse windows in eight sectors**, the missing light falls **0.83–1.75 arcseconds from the binary**, which is 28 arcseconds from the Gaia candidate. In Gaia’s resolved measurements, each bright star retains **99.97%** of its usual light near the predicted minimum. The binary retains **53.6%**. The Gaia candidate’s separate **11.84-day** signal remains open. [Sector-by-sector plot](figures/gaia-troi-00948-neighbor.png) · [Executed notebook](notebooks/gaia-troi-00948.ipynb) · [ZTF-timed sector measurements](sweep/gaia-troi-00948-ztf-clock.csv)
 
 ## Pick up a candidate
 
